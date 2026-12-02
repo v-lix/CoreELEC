@@ -2,8 +2,8 @@
 # Copyright (C) 2026-present Team CoreELEC (https://coreelec.org)
 
 PKG_NAME="omniphony"
-PKG_VERSION="c155c5e6914a7e4a99e27d37930891b8ab250c76"
-PKG_SHA256="6c327080a14ec7f6b6dd9b73dca908e6a6c02eb3c7201760d7ef9a5e21dcc93b"
+PKG_VERSION="db63b15a4835d0da9ca9e68b38598814d7bb96a1"
+PKG_SHA256="e7bd17ab067176de929a911154756b7c8bf13adf4555877d872640bbbc84c419"
 PKG_LICENSE="GPL-3.0-or-later"
 PKG_SITE="https://github.com/mgth/Omniphony"
 # The fork rather than PKG_SITE. It follows the current upstream interfaces and
