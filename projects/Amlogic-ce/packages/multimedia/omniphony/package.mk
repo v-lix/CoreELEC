@@ -2,8 +2,8 @@
 # Copyright (C) 2026-present Team CoreELEC (https://coreelec.org)
 
 PKG_NAME="omniphony"
-PKG_VERSION="301400b17305a79a9c2480eca24af8251e82664c"
-PKG_SHA256="2ec3eee9842954192860d53d766dc902febaf40c621e9b8c46b0c318b07b4ba8"
+PKG_VERSION="e06da3db1f87ef75e3f755d33aa9fc6b963b1a7b"
+PKG_SHA256="a21b502ee282f88781c0578cd65792187773992bdbd3cbae61ff6207e1656e7a"
 PKG_LICENSE="GPL-3.0-or-later"
 PKG_SITE="https://github.com/mgth/Omniphony"
 # The fork rather than PKG_SITE. It follows the current upstream interfaces and
@@ -57,11 +57,11 @@ PKG_SITE="https://github.com/mgth/Omniphony"
 #     takes it, and the codec's own config otherwise.
 #   - render.binaural.hrtf_grid_cache keeps the finished HRIR grids of a SOFA
 #     set in files the host names, one per stream rate: the codec names
-#     hrtf{khz}.grid beside the staged HRTF set, with diffuse-field
+#     <name>-{khz}.grid beside the staged HRTF set, with diffuse-field
 #     equalisation, so a custom HRTF plays from the start rather than after
 #     seconds of the embedded set. Kodi has the 48 kHz one built when the set
 #     is chosen (the helper's --prepare-hrtf); another rate's is built by its
-#     first stream. Another engine build rebuilds them.
+#     first stream. A change of grid format rebuilds them once.
 #
 # ABI 8 supplies the upstream height-tier labels, ABI 9 the NUL-terminated
 # orender_source_label query, ABI 10 the decode thread (orender_set_option's
